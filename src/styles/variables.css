@@ -1,0 +1,139 @@
+/* ============================================================
+   ANANYA ENTERPRISES — DESIGN TOKENS
+   ============================================================ */
+
+:root {
+  /* ── Brand Colors (from logo) ── */
+  --clr-brand-navy:       #0A2A54; /* Navy blue */
+  --clr-brand-navy-dark:  #061A38; /* Darker Navy */
+  --clr-brand-gold:       #C8A84B;
+  --clr-brand-gold-light: #E2C56A;
+
+  /* ── Base Neutrals ── */
+  --clr-void:       #080808;
+  --clr-charcoal:   #111111;
+  --clr-deep:       #181818;
+  --clr-steel:      #232323;
+  --clr-border:     #2A2A2A;
+  --clr-border-mid: #3A3A3A;
+  --clr-ash:        #555555;
+  --clr-fog:        #999999;
+  --clr-silver:     #BBBBBB;
+  --clr-paper:      #F0EDE7;
+  --clr-cream:      #F8F5F0;
+  --clr-white:      #FFFFFF;
+
+  /* ── Earth / Construction ── */
+  --clr-earth:      #7A5C1E;
+  --clr-soil:       #4A2E0E;
+  --clr-concrete:   #C4B8A6;
+  --clr-sand:       #D4C89A;
+  --clr-rust:       #8B3A2A;
+
+  /* ── Agricultural / Nature ── */
+  --clr-green-deep:  #1A3428;
+  --clr-green-mid:   #274D38;
+  --clr-green-light: #3D7058;
+  --clr-green-muted: #4A7A5A;
+
+  /* ── Typography ── */
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ── Type Scale ── */
+  --text-xs:   0.6875rem;   /* 11px */
+  --text-sm:   0.8125rem;   /* 13px */
+  --text-base: 1rem;         /* 16px */
+  --text-md:   1.0625rem;   /* 17px */
+  --text-lg:   1.1875rem;   /* 19px */
+  --text-xl:   1.375rem;    /* 22px */
+  --text-2xl:  1.625rem;    /* 26px */
+  --text-3xl:  2rem;         /* 32px */
+  --text-4xl:  2.5rem;      /* 40px */
+  --text-5xl:  3.25rem;     /* 52px */
+  --text-6xl:  4.25rem;     /* 68px */
+  --text-7xl:  5.5rem;      /* 88px */
+  --text-8xl:  7rem;         /* 112px */
+
+  /* ── Letter Spacing ── */
+  --tracking-tight:  -0.03em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.08em;
+  --tracking-wider:   0.15em;
+  --tracking-widest:  0.25em;
+
+  /* ── Line Heights ── */
+  --leading-none:   1;
+  --leading-tight:  1.1;
+  --leading-snug:   1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed:1.7;
+
+  /* ── Spacing ── */
+  --sp-1:   0.25rem;
+  --sp-2:   0.5rem;
+  --sp-3:   0.75rem;
+  --sp-4:   1rem;
+  --sp-5:   1.25rem;
+  --sp-6:   1.5rem;
+  --sp-8:   2rem;
+  --sp-10:  2.5rem;
+  --sp-12:  3rem;
+  --sp-16:  4rem;
+  --sp-20:  5rem;
+  --sp-24:  6rem;
+  --sp-32:  8rem;
+  --sp-40:  10rem;
+
+  /* Aliases for semantic spacing */
+  --space-xs:  var(--sp-2);
+  --space-sm:  var(--sp-4);
+  --space-md:  var(--sp-6);
+  --space-lg:  var(--sp-8);
+  --space-xl:  var(--sp-12);
+  --space-2xl: var(--sp-16);
+  --space-3xl: var(--sp-24);
+
+  /* ── Layout ── */
+  --container-max:     1440px;
+  --container-padding: clamp(1.25rem, 4vw, 4rem);
+  --nav-height:        5rem;
+  --section-padding-y: clamp(5rem, 10vw, 9rem);
+
+  /* ── Border Radius ── */
+  --radius-sm:   2px;
+  --radius-base: 4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md:   0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-lg:   0 12px 40px rgba(0, 0, 0, 0.6);
+  --shadow-glow-gold: 0 0 30px rgba(200, 168, 75, 0.15);
+
+  /* ── Easing ── */
+  --ease-out:        cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out:     cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:     cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-cinematic:  cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* ── Durations ── */
+  --dur-fast:   120ms;
+  --dur-base:   250ms;
+  --dur-slow:   500ms;
+  --dur-slower: 800ms;
+  --dur-scene:  1200ms;
+
+  /* ── Z-Index ── */
+  --z-behind:  -1;
+  --z-base:     0;
+  --z-above:    10;
+  --z-float:    50;
+  --z-nav:      100;
+  --z-overlay:  200;
+  --z-modal:    300;
+  --z-top:      400;
+}
